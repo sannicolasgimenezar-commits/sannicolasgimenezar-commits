@@ -1,6 +1,6 @@
 # Hola, soy Santiago 👋
 
-Desarrollador web Full Stack de Mendoza, Argentina, y estudiante de Ingeniería Informática en la Universidad de Mendoza.
+Desarrollador web Full Stack de Mendoza, Argentina.
 
 ## Qué hago
 - Diseño y desarrollo de landing pages responsive
