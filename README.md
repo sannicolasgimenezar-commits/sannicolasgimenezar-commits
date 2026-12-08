@@ -27,4 +27,4 @@ Desarrollador web Full Stack de Mendoza, Argentina.
 Español (nativo) · Inglés (intermedio)
 
 ## Contacto
-[LinkedIn](https://www.linkedin.com/in/santiago-gim%C3%A9nez-70a15a2ab/)
+[LinkedIn](https://www.linkedin.com/in/santiagonicolasgimenez/)
