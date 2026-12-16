@@ -17,6 +17,9 @@ Desarrollador web Full Stack de Mendoza, Argentina.
 
 | Proyecto | De qué se trata | Enlaces |
 | --- | --- | --- |
+| Libro mayor | API de contabilidad por partida doble: Django, PostgreSQL, asientos inmutables e idempotencia | [Código](https://github.com/sannicolasgimenezar-commits/libro-mayor) |
+| Taller de CV | Editor de currículum con vista previa A4, revisión ATS y exportación a PDF | [Probar](https://sannicolasgimenezar-commits.github.io/taller-de-cv/) · [Código](https://github.com/sannicolasgimenezar-commits/taller-de-cv) |
+| Rumbo | Seguimiento de envíos full stack: Django, React y PostgreSQL | [Código](https://github.com/sannicolasgimenezar-commits/rastreo-envios) |
 | Inventario | Django y React, con historial de movimientos | [Código](https://github.com/sannicolasgimenezar-commits/django-sql/tree/main/inventario) |
 | Aplicaciones en React | Ocho aplicaciones con pruebas | [Probar](https://sannicolasgimenezar-commits.github.io/react-apps/) · [Código](https://github.com/sannicolasgimenezar-commits/react-apps) |
 | JavaScript sin framework | Cinco proyectos con HTML, CSS y JavaScript | [Probar](https://sannicolasgimenezar-commits.github.io/javascript-web/) · [Código](https://github.com/sannicolasgimenezar-commits/javascript-web) |
